@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # install-osint-wsl.sh
-# Idempotent WSL2 installer for Dale's OSINT forks under wilcox101-maker.
+# Idempotent WSL2 installer for the owner's OSINT forks under wilcox101-maker.
 # Run inside Ubuntu (or similar) WSL:  bash install-osint-wsl.sh
 # Optional: SKIP_PRYINGDEEP=1  SKIP_SOCIAL_NODE=1  INSTALL_ROOT=~/osint
 set -euo pipefail

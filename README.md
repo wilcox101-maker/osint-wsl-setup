@@ -206,6 +206,6 @@ Remove the `# osint-wsl-setup` block from `~/.bashrc` and from `~/.zshrc` if you
 | `install-osint-wsl.sh` | Idempotent installer. Run it inside WSL |
 | `Copy-ToWsl.ps1` | Copies the installer and this README into Ubuntu |
 | `holehe-used` | Standalone wrapper around an already installed `holehe` |
-| `LICENSE` | MIT, Copyright 2026 Dale Wilcox |
+| `LICENSE` | MIT, Copyright 2026 wilcox101-maker |
 
 Clones, virtualenvs, and scan output stay under `INSTALL_ROOT` on the machine that ran the installer. Do not commit them back here.
