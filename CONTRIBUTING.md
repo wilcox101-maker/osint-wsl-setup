@@ -35,4 +35,4 @@ Re-runs must stay idempotent: update clones with `git pull --ff-only`, and refre
 
 ## License
 
-Contributions are released under the MIT license in `LICENSE` (Copyright 2026 Dale Wilcox).
+Contributions are released under the MIT license in `LICENSE` (Copyright 2026 wilcox101-maker).
